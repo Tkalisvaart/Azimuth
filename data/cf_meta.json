@@ -1,46 +1,46 @@
 {
   "l3_vectors": {
-    "Syn Flood": 43.403667,
-    "Mirai (Udp) Flood": 27.325342,
-    "Udp Flood": 9.658168,
-    "Mirai (Tcp) Flood": 8.765717,
-    "Dns Amplification": 1.727983,
-    "Sfu Flood": 1.560536,
-    "Dns Flood": 1.137085,
-    "Bogon Flood": 0.969997,
-    "Tcp Flood": 0.713147,
-    "Other": 4.738357
+    "Syn Flood": 29.864707,
+    "Mirai (Udp) Flood": 27.144822,
+    "Udp Flood": 17.422267,
+    "Dns Flood": 5.916129,
+    "Mirai (Tcp) Flood": 5.707352,
+    "Dns Amplification": 3.981857,
+    "Sfu Flood": 1.596273,
+    "Udp Fragments Flood": 1.45555,
+    "Bogon Flood": 1.013099,
+    "Other": 5.897947
   },
   "l3_protocols": {
-    "TCP": 53.920822,
-    "UDP": 45.522048,
-    "GRE": 0.485235,
-    "ICMP": 0.069906
+    "UDP": 60.997123,
+    "TCP": 38.145525,
+    "GRE": 0.805826,
+    "ICMP": 0.049138
   },
   "l7_methods": {
-    "HTTP GET Flood": 85.238834,
-    "HTTP POST Flood": 11.483075,
-    "HTTP HEAD Flood": 2.199541,
-    "HTTP OPTIONS Flood": 0.640917,
-    "HTTP PATCH Flood": 0.152056,
-    "HTTP DELETE Flood": 0.131567,
-    "HTTP PUT Flood": 0.11947,
-    "HTTP UNKNOWN Flood": 0.03454
+    "HTTP GET Flood": 85.370762,
+    "HTTP POST Flood": 11.218207,
+    "HTTP HEAD Flood": 2.218965,
+    "HTTP OPTIONS Flood": 0.696282,
+    "HTTP PATCH Flood": 0.169953,
+    "HTTP PUT Flood": 0.156016,
+    "HTTP DELETE Flood": 0.135571,
+    "HTTP UNKNOWN Flood": 0.034245
   },
   "l7_industries": {
-    "Computer Software": 24.862692,
-    "Retail": 14.859785,
-    "Information Technology and Services": 10.590281,
-    "Internet": 6.980373,
-    "Telecommunications": 3.827196,
-    "Gambling & Casinos": 3.48265,
-    "Hospitality": 2.849839,
-    "Research": 2.631284,
-    "Financial Services": 2.458756,
-    "Cryptocurrency": 2.237792
+    "Computer Software": 25.784016,
+    "Retail": 14.785041,
+    "Information Technology and Services": 10.283742,
+    "Internet": 6.390969,
+    "Gambling & Casinos": 3.669465,
+    "Telecommunications": 3.465064,
+    "Research": 2.650017,
+    "Hospitality": 2.248937,
+    "Financial Services": 2.182798,
+    "Cryptocurrency": 2.173562
   },
   "bgp_count": 0,
   "l3_count": 900,
   "l7_count": 600,
-  "updatedAt": "2026-11-30T20:57:54Z"
+  "updatedAt": "2026-12-01T09:49:59Z"
 }
