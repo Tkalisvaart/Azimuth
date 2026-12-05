@@ -1,46 +1,46 @@
 {
   "l3_vectors": {
-    "Mirai (Udp) Flood": 57.922325,
-    "Udp Flood": 23.454594,
-    "Syn Flood": 8.647132,
-    "Sfu Flood": 2.435927,
-    "Dns Flood": 2.019766,
-    "Bogon Flood": 0.978427,
-    "Mirai (Tcp) Flood": 0.758788,
-    "Ack Flood": 0.689246,
-    "Rst Flood": 0.623393,
-    "Other": 2.470402
+    "Mirai (Udp) Flood": 52.635357,
+    "Udp Flood": 24.265381,
+    "Syn Flood": 11.248003,
+    "Sfu Flood": 2.128257,
+    "Dns Flood": 2.047682,
+    "Bogon Flood": 1.179675,
+    "Tcp Flood": 0.90021,
+    "Ack-Rst Flood": 0.828085,
+    "Mirai (Tcp) Flood": 0.800662,
+    "Other": 3.966687
   },
   "l3_protocols": {
-    "UDP": 88.323975,
-    "TCP": 11.545719,
-    "GRE": 0.073119,
-    "ICMP": 0.054525
+    "UDP": 83.995498,
+    "TCP": 15.874572,
+    "GRE": 0.066379,
+    "ICMP": 0.061302
   },
   "l7_methods": {
-    "HTTP GET Flood": 81.170631,
-    "HTTP POST Flood": 14.14464,
-    "HTTP HEAD Flood": 3.547115,
-    "HTTP OPTIONS Flood": 0.713499,
-    "HTTP PATCH Flood": 0.138944,
-    "HTTP PUT Flood": 0.135926,
-    "HTTP DELETE Flood": 0.110404,
-    "HTTP UNKNOWN Flood": 0.03884
+    "HTTP GET Flood": 81.2107,
+    "HTTP POST Flood": 13.876143,
+    "HTTP HEAD Flood": 3.764063,
+    "HTTP OPTIONS Flood": 0.702471,
+    "HTTP PUT Flood": 0.151735,
+    "HTTP PATCH Flood": 0.141179,
+    "HTTP DELETE Flood": 0.121291,
+    "HTTP UNKNOWN Flood": 0.032419
   },
   "l7_industries": {
-    "Computer Software": 23.827903,
-    "Information Technology and Services": 11.154587,
-    "Retail": 10.302301,
-    "Internet": 6.577358,
-    "Adult Entertainment": 6.23631,
-    "Telecommunications": 3.155314,
-    "Gambling & Casinos": 3.105309,
-    "Gaming": 3.093866,
-    "Cryptocurrency": 2.3731,
-    "Research": 2.331581
+    "Computer Software": 24.106648,
+    "Information Technology and Services": 11.722974,
+    "Retail": 10.382743,
+    "Internet": 6.464336,
+    "Adult Entertainment": 5.678211,
+    "Gambling & Casinos": 3.691126,
+    "Telecommunications": 3.168596,
+    "Gaming": 2.912451,
+    "Cryptocurrency": 2.431096,
+    "Research": 2.358585
   },
   "bgp_count": 0,
   "l3_count": 900,
   "l7_count": 600,
-  "updatedAt": "2026-12-05T16:11:12Z"
+  "updatedAt": "2026-12-05T22:57:03Z"
 }
