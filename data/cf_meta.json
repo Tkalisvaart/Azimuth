@@ -1,46 +1,46 @@
 {
   "l3_vectors": {
-    "Udp Flood": 52.01475,
-    "Mirai (Udp) Flood": 32.618814,
-    "Mirai (Tcp) Flood": 6.668006,
-    "Tcp Flood": 1.655331,
-    "Sfu Flood": 1.618151,
-    "Ack Flood": 1.448184,
-    "Syn Flood": 0.743395,
-    "Vse Flood": 0.53255,
-    "Bogon Flood": 0.402095,
-    "Other": 2.298726
+    "Mirai (Udp) Flood": 48.45681,
+    "Udp Flood": 33.831608,
+    "Mirai (Tcp) Flood": 7.82162,
+    "Syn Flood": 2.573459,
+    "Dns Flood": 1.878361,
+    "Sfu Flood": 1.153394,
+    "Ack Flood": 1.010635,
+    "Dns Amplification": 0.594584,
+    "Tcp Flood": 0.470089,
+    "Other": 2.209442
   },
   "l3_protocols": {
-    "UDP": 88.511872,
-    "TCP": 11.291201,
-    "GRE": 0.040243,
-    "ICMP": 0.036919
+    "UDP": 86.978958,
+    "TCP": 12.33545,
+    "GRE": 0.411362,
+    "ICMP": 0.082151
   },
   "l7_methods": {
-    "HTTP GET Flood": 78.806746,
-    "HTTP POST Flood": 16.075724,
-    "HTTP HEAD Flood": 4.026533,
-    "HTTP OPTIONS Flood": 0.69128,
-    "HTTP DELETE Flood": 0.152717,
-    "HTTP PATCH Flood": 0.118731,
-    "HTTP PUT Flood": 0.108933,
-    "HTTP UNKNOWN Flood": 0.019336
+    "HTTP GET Flood": 79.336072,
+    "HTTP POST Flood": 15.972506,
+    "HTTP HEAD Flood": 3.65296,
+    "HTTP OPTIONS Flood": 0.673526,
+    "HTTP PATCH Flood": 0.125452,
+    "HTTP DELETE Flood": 0.121356,
+    "HTTP PUT Flood": 0.098323,
+    "HTTP UNKNOWN Flood": 0.019806
   },
   "l7_industries": {
-    "Computer Software": 25.252116,
-    "Information Technology and Services": 12.648051,
-    "Retail": 10.092769,
-    "Internet": 6.801645,
-    "Telecommunications": 3.448602,
-    "Adult Entertainment": 3.280918,
-    "Research": 2.758632,
-    "Media": 2.749693,
-    "Gambling & Casinos": 2.413081,
-    "Financial Services": 2.282628
+    "Computer Software": 26.585486,
+    "Information Technology and Services": 11.762872,
+    "Retail": 11.050939,
+    "Internet": 6.449799,
+    "Telecommunications": 3.500656,
+    "Adult Entertainment": 3.061843,
+    "Research": 2.927061,
+    "Gambling & Casinos": 2.373936,
+    "Online Media": 2.285459,
+    "Cryptocurrency": 2.247674
   },
   "bgp_count": 0,
   "l3_count": 900,
   "l7_count": 600,
-  "updatedAt": "2026-12-13T12:28:47Z"
+  "updatedAt": "2026-12-14T04:12:57Z"
 }
