@@ -1,46 +1,46 @@
 {
   "l3_vectors": {
-    "Udp Flood": 41.631544,
-    "Mirai (Udp) Flood": 40.151043,
-    "Sfu Flood": 5.873303,
-    "Syn Flood": 4.431384,
-    "Mirai (Tcp) Flood": 3.002185,
-    "Dns Amplification": 1.054028,
-    "Dns Flood": 0.82624,
-    "Cldap Flood": 0.742449,
-    "Tcp Flood": 0.27705,
-    "Other": 2.010772
+    "Udp Flood": 45.44968,
+    "Mirai (Udp) Flood": 32.728366,
+    "Syn Flood": 5.875291,
+    "Sfu Flood": 5.78063,
+    "Mirai (Tcp) Flood": 3.630632,
+    "Dns Amplification": 1.526355,
+    "Dns Flood": 0.838355,
+    "Cldap Flood": 0.80853,
+    "Invalid Raknet Flood": 0.49027,
+    "Other": 2.87189
   },
   "l3_protocols": {
-    "UDP": 91.564445,
-    "TCP": 8.266819,
-    "GRE": 0.148272,
-    "ICMP": 0.019488
+    "UDP": 89.191365,
+    "TCP": 10.620661,
+    "GRE": 0.162389,
+    "ICMP": 0.024422
   },
   "l7_methods": {
-    "HTTP GET Flood": 82.514211,
-    "HTTP POST Flood": 13.749638,
-    "HTTP HEAD Flood": 2.73893,
-    "HTTP OPTIONS Flood": 0.510959,
-    "HTTP PATCH Flood": 0.235543,
-    "HTTP DELETE Flood": 0.117137,
-    "HTTP PUT Flood": 0.113171,
-    "HTTP UNKNOWN Flood": 0.020412
+    "HTTP GET Flood": 82.33127,
+    "HTTP POST Flood": 13.776287,
+    "HTTP HEAD Flood": 2.802767,
+    "HTTP OPTIONS Flood": 0.555357,
+    "HTTP PATCH Flood": 0.252684,
+    "HTTP PUT Flood": 0.130357,
+    "HTTP DELETE Flood": 0.129392,
+    "HTTP UNKNOWN Flood": 0.021886
   },
   "l7_industries": {
-    "Computer Software": 23.899921,
-    "Information Technology and Services": 10.11523,
-    "Retail": 9.847343,
-    "Internet": 6.270875,
-    "Gambling & Casinos": 4.733607,
-    "Printing": 4.28015,
-    "Research": 3.273663,
-    "Telecommunications": 3.024813,
-    "Adult Entertainment": 2.739841,
-    "Cryptocurrency": 2.480323
+    "Computer Software": 23.729092,
+    "Information Technology and Services": 10.201296,
+    "Retail": 9.592127,
+    "Internet": 6.328595,
+    "Gambling & Casinos": 5.511068,
+    "Printing": 4.588932,
+    "Research": 3.100366,
+    "Telecommunications": 3.016446,
+    "Cryptocurrency": 2.48676,
+    "Financial Services": 2.225156
   },
   "bgp_count": 0,
   "l3_count": 900,
   "l7_count": 600,
-  "updatedAt": "2026-12-18T04:38:23Z"
+  "updatedAt": "2026-12-18T10:59:31Z"
 }
