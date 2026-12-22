@@ -1,46 +1,46 @@
 {
   "l3_vectors": {
-    "Mirai (Udp) Flood": 57.963289,
-    "Udp Flood": 17.727767,
-    "Syn Flood": 6.844583,
-    "Mirai (Tcp) Flood": 4.135119,
-    "Tcp Flood": 2.977089,
-    "Sfu Flood": 2.636155,
-    "Cldap Flood": 1.889043,
-    "Dns Amplification": 1.383652,
-    "Dns Flood": 1.314566,
-    "Other": 3.128739
+    "Mirai (Udp) Flood": 44.156931,
+    "Udp Flood": 19.407172,
+    "Mirai (Tcp) Flood": 17.421652,
+    "Syn Flood": 6.390492,
+    "Sfu Flood": 3.976934,
+    "Tcp Flood": 2.275344,
+    "Dns Amplification": 1.242434,
+    "Dns Flood": 1.23194,
+    "Cldap Flood": 1.016121,
+    "Other": 2.880982
   },
   "l3_protocols": {
-    "UDP": 84.109828,
-    "TCP": 15.679703,
-    "GRE": 0.104062,
-    "ICMP": 0.073057
+    "UDP": 72.18338,
+    "TCP": 27.660942,
+    "ICMP": 0.064674,
+    "GRE": 0.061484
   },
   "l7_methods": {
-    "HTTP GET Flood": 78.708943,
-    "HTTP POST Flood": 16.233057,
-    "HTTP HEAD Flood": 4.003772,
-    "HTTP OPTIONS Flood": 0.631074,
-    "HTTP PATCH Flood": 0.211025,
-    "HTTP DELETE Flood": 0.10414,
-    "HTTP PUT Flood": 0.090051,
-    "HTTP UNKNOWN Flood": 0.017939
+    "HTTP GET Flood": 79.884468,
+    "HTTP POST Flood": 15.412293,
+    "HTTP HEAD Flood": 3.677284,
+    "HTTP OPTIONS Flood": 0.614412,
+    "HTTP PATCH Flood": 0.206991,
+    "HTTP DELETE Flood": 0.100455,
+    "HTTP PUT Flood": 0.085731,
+    "HTTP UNKNOWN Flood": 0.018365
   },
   "l7_industries": {
-    "Computer Software": 21.663277,
-    "Information Technology and Services": 9.436007,
-    "Retail": 9.288265,
-    "Internet": 6.358608,
-    "Adult Entertainment": 5.465899,
-    "Research": 4.698705,
-    "Information Services": 3.715372,
-    "Telecommunications": 3.312659,
-    "Financial Services": 3.062913,
-    "Marketing and Advertising": 3.050379
+    "Computer Software": 21.67021,
+    "Information Technology and Services": 9.389769,
+    "Retail": 9.08938,
+    "Internet": 6.332834,
+    "Adult Entertainment": 5.403458,
+    "Research": 4.459641,
+    "Information Services": 3.914651,
+    "Telecommunications": 3.216738,
+    "Financial Services": 2.975031,
+    "Marketing and Advertising": 2.845309
   },
   "bgp_count": 0,
   "l3_count": 900,
   "l7_count": 600,
-  "updatedAt": "2026-12-22T03:07:32Z"
+  "updatedAt": "2026-12-22T11:09:39Z"
 }
