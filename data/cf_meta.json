@@ -1,46 +1,46 @@
 {
   "l3_vectors": {
-    "Mirai (Udp) Flood": 51.789354,
-    "Udp Flood": 29.267883,
-    "Syn Flood": 7.173548,
-    "Mirai (Tcp) Flood": 2.752855,
-    "Tcp Flood": 1.616666,
-    "Dns Flood": 1.566808,
-    "Sfu Flood": 1.1008,
-    "Dns Amplification": 0.760135,
-    "Cldap Flood": 0.646335,
-    "Other": 3.325614
+    "Mirai (Udp) Flood": 68.246788,
+    "Udp Flood": 18.52862,
+    "Mirai (Tcp) Flood": 4.318681,
+    "Syn Flood": 2.267384,
+    "Dns Flood": 1.464164,
+    "Tcp Flood": 0.916678,
+    "Dns Amplification": 0.669253,
+    "Sfu Flood": 0.652861,
+    "Cldap Flood": 0.565948,
+    "Other": 2.369621
   },
   "l3_protocols": {
-    "UDP": 87.202515,
-    "TCP": 12.768393,
-    "ICMP": 0.024804,
-    "GRE": 0.002547
+    "UDP": 91.569659,
+    "TCP": 8.403805,
+    "ICMP": 0.021439,
+    "GRE": 0.003596
   },
   "l7_methods": {
-    "HTTP GET Flood": 79.724955,
-    "HTTP POST Flood": 15.434173,
-    "HTTP HEAD Flood": 3.587077,
-    "HTTP OPTIONS Flood": 0.650055,
-    "HTTP PATCH Flood": 0.241325,
-    "HTTP DELETE Flood": 0.166636,
-    "HTTP PUT Flood": 0.161838,
-    "HTTP UNKNOWN Flood": 0.033942
+    "HTTP GET Flood": 79.314971,
+    "HTTP POST Flood": 15.807206,
+    "HTTP HEAD Flood": 3.607045,
+    "HTTP OPTIONS Flood": 0.6923,
+    "HTTP PATCH Flood": 0.240932,
+    "HTTP DELETE Flood": 0.170306,
+    "HTTP PUT Flood": 0.153606,
+    "HTTP UNKNOWN Flood": 0.013634
   },
   "l7_industries": {
-    "Computer Software": 24.500832,
-    "Information Technology and Services": 11.042549,
-    "Retail": 10.079035,
-    "Internet": 5.672596,
-    "Research": 4.370374,
-    "Telecommunications": 3.329554,
-    "Marketing and Advertising": 3.319747,
-    "Gambling & Casinos": 2.883383,
-    "Financial Services": 2.642268,
-    "Cryptocurrency": 2.48344
+    "Computer Software": 24.86799,
+    "Information Technology and Services": 11.303716,
+    "Retail": 10.377942,
+    "Internet": 5.570573,
+    "Research": 4.295608,
+    "Marketing and Advertising": 3.424888,
+    "Telecommunications": 3.199663,
+    "Financial Services": 2.660107,
+    "Gambling & Casinos": 2.645617,
+    "Information Services": 2.514103
   },
   "bgp_count": 0,
   "l3_count": 900,
   "l7_count": 600,
-  "updatedAt": "2026-12-23T13:22:11Z"
+  "updatedAt": "2026-12-23T19:50:16Z"
 }
