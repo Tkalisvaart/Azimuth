@@ -1,46 +1,46 @@
 {
   "l3_vectors": {
-    "Mirai (Udp) Flood": 59.082743,
-    "Udp Flood": 20.941791,
-    "Mirai (Tcp) Flood": 8.823352,
-    "Syn Flood": 6.146008,
-    "Dns Flood": 1.491039,
-    "Invalid Enet Flood": 1.021763,
-    "Sfu Flood": 0.732487,
-    "Tcp Flood": 0.416872,
-    "Tls Client Hello Flood": 0.380602,
-    "Other": 0.963342
+    "Mirai (Udp) Flood": 63.354449,
+    "Udp Flood": 21.744051,
+    "Syn Flood": 4.355599,
+    "Dns Flood": 4.212955,
+    "Sfu Flood": 2.187314,
+    "Mirai (Tcp) Flood": 1.095379,
+    "Invalid Enet Flood": 0.934558,
+    "Tcp Flood": 0.720583,
+    "Tls Client Hello Flood": 0.3591,
+    "Other": 1.036011
   },
   "l3_protocols": {
-    "UDP": 83.961574,
-    "TCP": 15.985902,
-    "GRE": 0.035211,
-    "ICMP": 0.016144
+    "UDP": 92.931719,
+    "TCP": 6.826143,
+    "GRE": 0.225496,
+    "ICMP": 0.015862
   },
   "l7_methods": {
-    "HTTP GET Flood": 79.922969,
-    "HTTP POST Flood": 16.060938,
-    "HTTP HEAD Flood": 3.007902,
-    "HTTP OPTIONS Flood": 0.761684,
-    "HTTP PATCH Flood": 0.095693,
-    "HTTP PUT Flood": 0.082683,
-    "HTTP DELETE Flood": 0.062141,
-    "HTTP UNKNOWN Flood": 0.005989
+    "HTTP GET Flood": 77.250322,
+    "HTTP POST Flood": 17.0513,
+    "HTTP HEAD Flood": 4.650921,
+    "HTTP OPTIONS Flood": 0.752432,
+    "HTTP PATCH Flood": 0.110435,
+    "HTTP PUT Flood": 0.106709,
+    "HTTP DELETE Flood": 0.071305,
+    "HTTP UNKNOWN Flood": 0.006577
   },
   "l7_industries": {
-    "Computer Software": 20.510579,
-    "Retail": 10.85702,
-    "Information Technology and Services": 8.826391,
-    "Gambling & Casinos": 6.911146,
-    "Internet": 5.20474,
-    "US Federal Government": 4.624418,
-    "Media": 3.689171,
-    "Adult Entertainment": 3.382415,
-    "Research": 3.35611,
-    "Telecommunications": 3.056069
+    "Computer Software": 21.601325,
+    "Retail": 11.087533,
+    "Information Technology and Services": 9.311372,
+    "Internet": 5.56835,
+    "US Federal Government": 4.852551,
+    "Gambling & Casinos": 4.323513,
+    "Telecommunications": 3.317765,
+    "Research": 3.2642,
+    "Marketing and Advertising": 3.247867,
+    "Adult Entertainment": 3.229203
   },
   "bgp_count": 0,
   "l3_count": 900,
   "l7_count": 600,
-  "updatedAt": "2026-12-29T07:57:28Z"
+  "updatedAt": "2026-12-29T16:24:14Z"
 }
